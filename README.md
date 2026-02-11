@@ -29,8 +29,7 @@
 
 ## 📊 GitHub Stats
 
-![Sher's GitHub stats](https://github-readme-stats.vercel.app/api?username=Sher-Bahadur-417&show_icons=true&theme=default&hide_border=true)
-
+![Sher's GitHub stats](https://github-readme-stats.vercel.app/api?username=Sher-Bahadur-417&show_icons=true&hide_border=true&cache_seconds=1800)
 
 ## 📫 Connect With Me
 
