@@ -1,16 +1,44 @@
-## Hi there 👋
+# 👋 Hi, I'm Sher Bahadur
 
-<!--
-**Sher-Bahadur-417/Sher-Bahadur-417** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Frontend Developer | HTML | CSS | JavaScript  
+🚀 Passionate about Web Development & AI  
+🎯 Goal: Becoming a Professional Software Engineer  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Skills
+
+- 🌐 HTML5
+- 🎨 CSS3
+- ⚡ JavaScript
+- 🧠 Basic C Programming
+- 🤖 Learning Python & AI
+
+---
+
+## 📌 Featured Project
+
+### 🍽 Restaurant Website
+✔ Responsive Design  
+✔ Add-to-Cart System  
+✔ Dark Mode Toggle  
+✔ Mobile Navigation Menu  
+✔ Customer Testimonials Slider  
+
+---
+
+## 📊 GitHub Stats
+
+![Sher's GitHub stats](https://github-readme-stats.vercel.app/api?username=Sher-Bahadur-417&show_icons=true&theme=default&hide_border=true)
+
+
+## 📫 Connect With Me
+
+- 💼 LinkedIn:
+- (https://www.linkedin.com/in/sherbahadur605/)
+- 📧 Email: (sb1895218@gmail.com
+)
+
+---
+
+⭐ “Be the best version of yourself.”
