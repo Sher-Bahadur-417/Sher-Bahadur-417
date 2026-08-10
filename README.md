@@ -34,9 +34,8 @@
 ## 📫 Connect With Me
 
 - 💼 LinkedIn:
-- (https://www.linkedin.com/in/sherbahadur605/)
-- 📧 Email: (sb1895218@gmail.com
-)
+- (https://www.linkedin.com/in/sherbahadur604)
+- 📧 Email: (sherbahadur.tech@gmail.com )
 
 ---
 
