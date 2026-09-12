@@ -1,8 +1,9 @@
-# Sher Bahadur 417
+# Project Software Project
 
 ## Overview
 
-**Sher-Bahadur-417** is a software project built using **modern technologies**.
+**project-software-project** is a software project built using **modern technologies**.
+A software project built with modern software. Clean architecture and modular codebase.
 
 ## Tech Stack
 
@@ -23,10 +24,10 @@ README.md            # Project documentation and getting started guide.
 
 ```bash
 # Clone the repository
-git clone https://github.com/Sher-Bahadur-417/Sher-Bahadur-417.git
+git clone https://github.com/Sher-Bahadur-Dev/project-software-project.git
 
 # Navigate into the project folder
-cd Sher-Bahadur-417
+cd project-software-project
 
 ```
 
